@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel · Adequação do ERP à CBS/IBS (dados fictícios)</title>
+<style>
+  :root { color-scheme: light; }
+  .viz-root {
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,.10);
+    --st-nao: #84b9f3; --st-dev: #338ced; --st-hom: #1b64be; --st-ok: #0aac23;
+    --ink-on-nao: #0b0b0b; --ink-on-dev: #ffffff; --ink-on-hom: #ffffff; --ink-on-ok: #ffffff;
+    --bar: #257de0;
+    --risk-critico: #dc3c3d; --risk-alto: #f18a59; --risk-medio: #fbb315;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) { color-scheme: dark; }
+    :root:where(:not([data-theme="light"])) .viz-root {
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,.10);
+      --st-nao: #1757ac; --st-dev: #257de0; --st-hom: #6aabf1; --st-ok: #0aac23;
+      --ink-on-nao: #ffffff; --ink-on-dev: #ffffff; --ink-on-hom: #0b0b0b; --ink-on-ok: #ffffff;
+      --bar: #338ced;
+    }
+  }
+  :root[data-theme="dark"] { color-scheme: dark; }
+  :root[data-theme="dark"] .viz-root {
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,.10);
+    --st-nao: #1757ac; --st-dev: #257de0; --st-hom: #6aabf1; --st-ok: #0aac23;
+    --ink-on-nao: #ffffff; --ink-on-dev: #ffffff; --ink-on-hom: #0b0b0b; --ink-on-ok: #ffffff;
+    --bar: #338ced;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  .viz-root { background: var(--page); color: var(--ink); min-height: 100vh;
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 24px; }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  header { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
+  h1 { font-size: 20px; margin: 0 0 4px; font-weight: 600; }
+  .sub { color: var(--ink-2); margin: 0; }
+  .aviso { margin-top: 12px; padding: 8px 12px; background: var(--surface); border: 1px solid var(--ring);
+    border-radius: 8px; color: var(--ink-2); font-size: 13px; }
+  button, select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis);
+    border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+  button:hover, select:hover { border-color: var(--ink-2); }
+  button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--bar); outline-offset: 2px; }
+  .filtros { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 20px 0 16px; }
+  .filtros label { color: var(--ink-2); font-size: 13px; display: flex; gap: 8px; align-items: center; }
+  .grid { display: grid; gap: 16px; }
+  .tiles { grid-template-columns: 1.4fr repeat(3, 1fr); }
+  .duas { grid-template-columns: 1.25fr 1fr; margin-top: 16px; }
+  @media (max-width: 900px) { .tiles, .duas { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 620px) { .tiles, .duas { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 16px; }
+  .card h2 { font-size: 14px; font-weight: 600; margin: 0 0 2px; }
+  .card .nota { color: var(--ink-2); font-size: 12.5px; margin: 0 0 12px; }
+  .tile .rot { color: var(--ink-2); font-size: 13px; }
+  .tile .val { font-size: 30px; font-weight: 600; line-height: 1.15; margin-top: 4px; }
+  .tile.hero .val { font-size: 52px; }
+  .tile .det { color: var(--ink-2); font-size: 12.5px; margin-top: 2px; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 12px; font-size: 12.5px; color: var(--ink-2); }
+  .legenda span { display: inline-flex; align-items: center; gap: 6px; }
+  .sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .linha { display: grid; grid-template-columns: 150px 1fr 34px; gap: 10px; align-items: center; margin: 8px 0; }
+  .linha .nome { font-size: 13px; }
+  .linha .nome small { display: block; color: var(--ink-2); font-size: 11.5px; }
+  .trilho { display: flex; gap: 2px; height: 24px; }
+  .seg { height: 24px; display: flex; align-items: center; padding-left: 6px; font-size: 12px; font-weight: 600;
+    overflow: hidden; white-space: nowrap; min-width: 0; cursor: default; }
+  .seg:last-child { border-radius: 0 4px 4px 0; }
+  .seg:hover, .seg:focus-visible { filter: brightness(1.12); }
+  .tot { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; }
+  .pareto .linha { grid-template-columns: 190px 1fr 30px; }
+  .pareto .barra { height: 18px; background: var(--bar); border-radius: 0 4px 4px 0; cursor: default; }
+  .pareto .barra:hover, .pareto .barra:focus-visible { filter: brightness(1.12); }
+  .pareto .nome { font-size: 12.5px; }
+  .vazio { color: var(--ink-2); padding: 12px 0; }
+  .acoes { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .acoes button { font-size: 12.5px; padding: 4px 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th { text-align: left; color: var(--ink-2); font-weight: 600; border-bottom: 1px solid var(--axis); padding: 6px 8px; }
+  td { padding: 6px 8px; border-bottom: 1px solid var(--grid); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .rolagem { max-height: 360px; overflow: auto; }
+  .risco { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .risco i { font-style: normal; font-size: 11px; }
+  #tip { position: fixed; z-index: 10; pointer-events: none; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--axis); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+    display: none; max-width: 280px; }
+  #tip b { font-size: 15px; display: block; }
+  #tip span { color: var(--ink-2); }
+  footer { color: var(--ink-2); font-size: 12.5px; margin-top: 20px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (forced-colors: active) { .seg, .barra { border: 1px solid CanvasText; } }
+</style>
+</head>
+<body>
+<div class="viz-root" id="raiz">
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Adequação do ERP à CBS/IBS · acompanhamento por onda</h1>
+      <p class="sub" id="ref"></p>
+    </div>
+    <button id="tema" type="button" aria-label="Alternar tema claro ou escuro">Tema</button>
+  </header>
+  <p class="aviso"><strong>Dados fictícios.</strong> Cliente, status e ocorrências são simulados para demonstrar o processo.
+    Prazos seguem o Ato Conjunto RFB/CGIBS nº 4/2026 (consulta em 07/12/2026) e podem mudar; confira nas fontes oficiais.</p>
+
+  <div class="filtros" role="group" aria-label="Filtros">
+    <label>Regime tributário
+      <select id="fReg"><option value="">Todos</option><option>Lucro Real</option><option>Lucro Presumido</option><option>Simples Nacional</option></select>
+    </label>
+    <label>Onda
+      <select id="fOnda"><option value="">Todas</option><option>Onda 1</option><option>Onda 2</option><option>Onda 3</option><option>Onda 4</option></select>
+    </label>
+  </div>
+
+  <section class="grid tiles" aria-label="Indicadores">
+    <div class="card tile hero"><div class="rot">Obrigações concluídas</div><div class="val" id="tConc">—</div><div class="det" id="tConcD"></div></div>
+    <div class="card tile"><div class="rot">Obrigações no recorte</div><div class="val" id="tTot">—</div><div class="det" id="tTotD"></div></div>
+    <div class="card tile"><div class="rot">Em risco crítico</div><div class="val" id="tCrit">—</div><div class="det">vencidas ou não iniciadas a menos de 45 dias</div></div>
+    <div class="card tile"><div class="rot">Dias até a Onda 4</div><div class="val" id="tDias">—</div><div class="det">01/01/2027 · Simples Nacional, monofásica e importação</div></div>
+  </section>
+
+  <section class="grid duas">
+    <div class="card" id="c1">
+      <div class="acoes"><div><h2>Situação das obrigações por onda</h2>
+        <p class="nota">Uma obrigação é um documento fiscal de um cliente com prazo legal.</p></div>
+        <button type="button" data-alvo="c1">Ver como tabela</button></div>
+      <div id="c1g"></div>
+    </div>
+    <div class="card pareto" id="c2">
+      <div class="acoes"><div><h2>Causa-raiz das ocorrências</h2>
+        <p class="nota">Ocorrências desde 03/08/2026 no recorte de regime.</p></div>
+        <button type="button" data-alvo="c2">Ver como tabela</button></div>
+      <div id="c2g"></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Fila de ação · obrigações abertas</h2>
+    <p class="nota">Ordenada por risco e por dias até o prazo. Regra de risco em docs/02-analise-impacto.md.</p>
+    <div class="rolagem"><table id="tab"><thead><tr>
+      <th>Risco</th><th>Cliente</th><th>Documento</th><th>Regime</th><th>Onda</th><th>Situação</th><th class="n">Dias p/ prazo</th>
+    </tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <footer>Código e dados: scripts/gerar_dados.py · Este painel não substitui consultoria tributária.</footer>
+</div>
+<div id="tip" role="status"></div>
+</div>
+
+<script>
+const DADOS = /*__DADOS__*/;
+const ONDAS = [["Onda 1","03/08/2026"],["Onda 2","01/10/2026"],["Onda 3","01/12/2026"],["Onda 4","01/01/2027"]];
+const STATUS = [
+  ["Concluído","var(--st-ok)","var(--ink-on-ok)"],
+  ["Em homologação","var(--st-hom)","var(--ink-on-hom)"],
+  ["Em desenvolvimento","var(--st-dev)","var(--ink-on-dev)"],
+  ["Não iniciado","var(--st-nao)","var(--ink-on-nao)"]];
+const RISCO = {"Crítico":["var(--risk-critico)","✖"],"Alto":["var(--risk-alto)","▲"],"Médio":["var(--risk-medio)","◆"]};
+const ORDEM_RISCO = {"Crítico":0,"Alto":1,"Médio":2};
+const cli = Object.fromEntries(DADOS.clientes.map(c => [c.cliente_id, c]));
+const $ = s => document.querySelector(s);
+const pt = n => n.toLocaleString("pt-BR");
+const dataBR = iso => iso.split("-").reverse().join("/");
+let tabelaC1 = false, tabelaC2 = false;
+
+function recorte() {
+  const reg = $("#fReg").value, onda = $("#fOnda").value;
+  return {
+    ob: DADOS.obrigacoes.filter(o => (!reg || o.regime === reg) && (!onda || o.onda === onda)),
+    oc: DADOS.ocorrencias.filter(o => !reg || cli[o.cliente_id].regime === reg),
+    reg, onda
+  };
+}
+function el(tag, props = {}, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) { if (k === "class") e.className = v; else if (k === "style") e.style.cssText = v; else e.setAttribute(k, v); }
+  for (const f of filhos) e.append(f instanceof Node ? f : document.createTextNode(String(f)));
+  return e;
+}
+const tip = $("#tip");
+function mostra(ev, titulo, valor, detalhe) {
+  tip.replaceChildren(el("b", {}, valor), el("div", {}, titulo), el("span", {}, detalhe || ""));
+  tip.style.display = "block";
+  const r = ev.currentTarget.getBoundingClientRect();
+  const x = ev.clientX ? ev.clientX + 12 : r.left + r.width / 2;
+  const y = ev.clientY ? ev.clientY + 12 : r.bottom + 8;
+  tip.style.left = Math.min(x, innerWidth - tip.offsetWidth - 8) + "px";
+  tip.style.top = Math.min(y, innerHeight - tip.offsetHeight - 8) + "px";
+}
+const esconde = () => tip.style.display = "none";
+function ligaTip(node, titulo, valor, detalhe) {
+  node.setAttribute("tabindex", "0");
+  node.setAttribute("aria-label", `${titulo}: ${valor}. ${detalhe || ""}`);
+  node.addEventListener("pointermove", e => mostra(e, titulo, valor, detalhe));
+  node.addEventListener("pointerleave", esconde);
+  node.addEventListener("focus", e => mostra({currentTarget: node}, titulo, valor, detalhe));
+  node.addEventListener("blur", esconde);
+}
+
+function desenhaStatus(ob) {
+  const alvo = $("#c1g"); alvo.replaceChildren();
+  const leg = el("div", {class: "legenda"});
+  STATUS.forEach(([s, cor]) => leg.append(el("span", {}, el("i", {class: "sw", style: `background:${cor}`}), s)));
+  if (!tabelaC1) alvo.append(leg);
+  const linhas = ONDAS.map(([w, dt]) => ({w, dt, itens: ob.filter(o => o.onda === w)})).filter(l => l.itens.length);
+  if (!linhas.length) { alvo.append(el("div", {class: "vazio"}, "Nenhuma obrigação neste recorte.")); return; }
+  if (tabelaC1) {
+    const t = el("table"), cab = el("tr", {}, el("th", {}, "Onda"), ...STATUS.map(s => el("th", {class: "n"}, s[0])), el("th", {class: "n"}, "Total"));
+    t.append(el("thead", {}, cab));
+    const tb = el("tbody");
+    linhas.forEach(l => tb.append(el("tr", {}, el("td", {}, `${l.w} · ${l.dt}`),
+      ...STATUS.map(([s]) => el("td", {class: "n"}, l.itens.filter(o => o.status === s).length)), el("td", {class: "n"}, l.itens.length))));
+    t.append(tb); alvo.append(t); return;
+  }
+  linhas.forEach(l => {
+    const trilho = el("div", {class: "trilho", role: "group", "aria-label": `${l.w}: ${l.itens.length} obrigações`});
+    STATUS.forEach(([s, cor, tinta]) => {
+      const n = l.itens.filter(o => o.status === s).length;
+      if (!n) return;
+      const pct = Math.round(100 * n / l.itens.length);
+      const seg = el("div", {class: "seg", style: `flex:${n} 1 0; background:${cor}; color:${tinta}`});
+      // rótulo só se couber (medido depois de inserido)
+      seg.dataset.rot = n;
+      ligaTip(seg, `${l.w} · ${s}`, `${n} de ${l.itens.length}`, `${pct}% das obrigações da onda`);
+      trilho.append(seg);
+    });
+    alvo.append(el("div", {class: "linha"}, el("div", {class: "nome"}, l.w, el("small", {}, "prazo " + l.dt)), trilho, el("div", {class: "tot"}, l.itens.length)));
+  });
+  alvo.querySelectorAll(".seg").forEach(s => { if (s.clientWidth >= 30) s.textContent = s.dataset.rot; });
+}
+
+function desenhaPareto(oc) {
+  const alvo = $("#c2g"); alvo.replaceChildren();
+  const cont = {}; oc.forEach(o => cont[o.causa_raiz] = (cont[o.causa_raiz] || 0) + 1);
+  const lista = Object.entries(cont).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt"));
+  const total = oc.length;
+  if (!total) { alvo.append(el("div", {class: "vazio"}, "Nenhuma ocorrência neste recorte.")); return; }
+  if (tabelaC2) {
+    const t = el("table", {}, el("thead", {}, el("tr", {}, el("th", {}, "Causa-raiz"), el("th", {class: "n"}, "Qtde"), el("th", {class: "n"}, "%"), el("th", {class: "n"}, "% acum."))));
+    const tb = el("tbody"); let ac = 0;
+    lista.forEach(([c, n]) => { ac += n; tb.append(el("tr", {}, el("td", {}, c), el("td", {class: "n"}, n), el("td", {class: "n"}, (100 * n / total).toFixed(1).replace(".", ",")), el("td", {class: "n"}, (100 * ac / total).toFixed(1).replace(".", ",")))); });
+    t.append(tb); alvo.append(t); return;
+  }
+  const max = lista[0][1]; let ac = 0;
+  lista.forEach(([c, n]) => {
+    ac += n;
+    const barra = el("div", {class: "barra", style: `width:${Math.max(4, 100 * n / max)}%`});
+    ligaTip(barra, c, `${n} ocorrências`, `${Math.round(100 * n / total)}% do total · acumulado ${Math.round(100 * ac / total)}%`);
+    alvo.append(el("div", {class: "linha"}, el("div", {class: "nome"}, c), el("div", {}, barra), el("div", {class: "tot"}, n)));
+  });
+}
+
+function desenhaFila(ob) {
+  const tb = $("#tab tbody"); tb.replaceChildren();
+  const abertas = ob.filter(o => o.status !== "Concluído")
+    .sort((a, b) => ORDEM_RISCO[a.risco] - ORDEM_RISCO[b.risco] || a.dias_para_prazo - b.dias_para_prazo || a.cliente_id.localeCompare(b.cliente_id));
+  if (!abertas.length) { tb.append(el("tr", {}, el("td", {colspan: 7, class: "vazio"}, "Nada em aberto neste recorte."))); return; }
+  abertas.forEach(o => {
+    const [cor, icone] = RISCO[o.risco];
+    const dias = o.dias_para_prazo < 0 ? `${Math.abs(o.dias_para_prazo)} em atraso` : String(o.dias_para_prazo);
+    tb.append(el("tr", {},
+      el("td", {}, el("span", {class: "risco"}, el("i", {style: `color:${cor}`, "aria-hidden": "true"}, icone), o.risco)),
+      el("td", {}, cli[o.cliente_id].nome), el("td", {}, o.documento), el("td", {}, o.regime), el("td", {}, o.onda), el("td", {}, o.status),
+      el("td", {class: "n"}, dias)));
+  });
+}
+
+function atualiza() {
+  const {ob, oc} = recorte();
+  const conc = ob.filter(o => o.status === "Concluído").length;
+  $("#tConc").textContent = ob.length ? Math.round(100 * conc / ob.length) + "%" : "—";
+  $("#tConcD").textContent = `${conc} de ${ob.length} obrigações`;
+  $("#tTot").textContent = pt(ob.length);
+  $("#tTotD").textContent = `${new Set(ob.map(o => o.cliente_id)).size} clientes`;
+  $("#tCrit").textContent = ob.filter(o => o.risco === "Crítico").length;
+  const dias = Math.round((Date.parse("2027-01-01") - Date.parse(DADOS.referencia)) / 864e5);
+  $("#tDias").textContent = dias;
+  desenhaStatus(ob); desenhaPareto(oc); desenhaFila(ob);
+}
+
+$("#ref").textContent = "Referência: " + dataBR(DADOS.referencia) + " · 52 clientes fictícios";
+$("#fReg").addEventListener("change", atualiza);
+$("#fOnda").addEventListener("change", atualiza);
+document.querySelectorAll("[data-alvo]").forEach(b => b.addEventListener("click", () => {
+  if (b.dataset.alvo === "c1") tabelaC1 = !tabelaC1; else tabelaC2 = !tabelaC2;
+  b.textContent = (b.dataset.alvo === "c1" ? tabelaC1 : tabelaC2) ? "Ver como gráfico" : "Ver como tabela";
+  atualiza();
+}));
+$("#tema").addEventListener("click", () => {
+  const r = document.documentElement, atual = r.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  r.dataset.theme = atual === "dark" ? "light" : "dark"; atualiza();
+});
+addEventListener("resize", atualiza);
+atualiza();
+</script>
+</body>
+</html>

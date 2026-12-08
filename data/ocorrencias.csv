@@ -1,0 +1,97 @@
+ocorrencia_id,data,cliente_id,documento,tipo,causa_raiz,status,horas_resolucao
+OC001,2026-11-25,C047,NF-e,Incidente,Outros,Resolvido,2.7
+OC002,2026-10-23,C045,NF-e monofásica,Incidente,Cadastro de produto incompleto,Resolvido,6.4
+OC003,2026-11-06,C002,NF-e,Requisição,Dado de destinatário inconsistente,Resolvido,2.2
+OC004,2026-10-17,C041,NFS-e,Incidente,Cadastro de produto incompleto,Resolvido,3.9
+OC005,2026-08-07,C052,NF-e,Incidente,Outros,Resolvido,3.2
+OC006,2026-09-23,C016,NFC-e,Incidente,Parametrização de regime incorreta,Resolvido,1.6
+OC007,2026-08-15,C025,NFC-e,Incidente,Cadastro de produto incompleto,Resolvido,3.7
+OC008,2026-09-14,C015,MDF-e,Requisição,Cadastro de produto incompleto,Resolvido,1.4
+OC009,2026-12-03,C029,NFC-e,Incidente,Cadastro de produto incompleto,Resolvido,6.4
+OC010,2026-08-15,C007,NF-e,Requisição,Parametrização de regime incorreta,Resolvido,3.9
+OC011,2026-11-17,C048,NFC-e,Incidente,Leiaute desatualizado,Resolvido,6.3
+OC012,2026-10-25,C010,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,5.0
+OC013,2026-08-07,C018,NFC-e,Incidente,Leiaute desatualizado,Resolvido,3.1
+OC014,2026-11-20,C003,NFC-e,Requisição,Parametrização de regime incorreta,Resolvido,11.0
+OC015,2026-10-22,C051,NFC-e,Incidente,Cadastro de produto incompleto,Resolvido,6.1
+OC016,2026-10-22,C038,NFS-e,Incidente,Cadastro de produto incompleto,Resolvido,2.8
+OC017,2026-10-05,C047,NF-e,Requisição,Regra fiscal indefinida,Resolvido,2.9
+OC018,2026-10-18,C044,NFC-e,Requisição,Cadastro de produto incompleto,Resolvido,2.8
+OC019,2026-10-21,C022,NF-e,Incidente,Dado de destinatário inconsistente,Resolvido,4.0
+OC020,2026-09-07,C038,NFS-e,Incidente,Regra fiscal indefinida,Resolvido,2.8
+OC021,2026-09-06,C037,NFS-e locação/cessão,Incidente,Outros,Resolvido,1.8
+OC022,2026-11-23,C011,NF-e,Incidente,Dado de destinatário inconsistente,Resolvido,1.0
+OC023,2026-09-02,C041,NFS-e,Requisição,Dado de destinatário inconsistente,Resolvido,3.1
+OC024,2026-10-06,C010,MDF-e,Incidente,Outros,Resolvido,5.5
+OC025,2026-09-19,C014,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,1.7
+OC026,2026-09-15,C022,NF-e,Incidente,Regra fiscal indefinida,Resolvido,5.5
+OC027,2026-10-15,C016,NFC-e,Incidente,Leiaute desatualizado,Resolvido,4.2
+OC028,2026-10-02,C009,NF-e,Incidente,Outros,Resolvido,5.9
+OC029,2026-09-15,C009,NFC-e,Incidente,Regra fiscal indefinida,Resolvido,10.8
+OC030,2026-11-21,C017,NFC-e,Incidente,Dado de destinatário inconsistente,Em andamento,
+OC031,2026-11-23,C014,MDF-e,Requisição,Cadastro de produto incompleto,Resolvido,1.5
+OC032,2026-08-12,C041,NFS-e,Requisição,Dado de destinatário inconsistente,Resolvido,5.6
+OC033,2026-10-09,C018,NFC-e,Incidente,Cadastro de produto incompleto,Resolvido,14.5
+OC034,2026-10-19,C022,NF-e,Requisição,Cadastro de produto incompleto,Resolvido,1.1
+OC035,2026-10-21,C009,NFC-e,Incidente,Regra fiscal indefinida,Resolvido,6.6
+OC036,2026-08-13,C023,NF-e,Requisição,Dado de destinatário inconsistente,Resolvido,2.1
+OC037,2026-11-01,C014,MDF-e,Incidente,Leiaute desatualizado,Resolvido,5.0
+OC038,2026-09-13,C003,NFC-e,Incidente,Dado de destinatário inconsistente,Resolvido,6.9
+OC039,2026-08-19,C041,NFS-e,Incidente,Cadastro de produto incompleto,Resolvido,2.3
+OC040,2026-11-03,C022,NFC-e,Incidente,Parametrização de regime incorreta,Resolvido,1.0
+OC041,2026-09-18,C005,NF-e,Requisição,Cadastro de produto incompleto,Resolvido,0.9
+OC042,2026-09-23,C026,NF-e,Incidente,Regra fiscal indefinida,Resolvido,2.7
+OC043,2026-10-14,C042,NFS-e,Incidente,Parametrização de regime incorreta,Resolvido,9.7
+OC044,2026-08-20,C044,NFC-e,Incidente,Cadastro de produto incompleto,Resolvido,4.7
+OC045,2026-08-04,C007,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,4.4
+OC046,2026-09-05,C021,NF-e,Incidente,Regra fiscal indefinida,Resolvido,5.1
+OC047,2026-08-04,C019,NF-e,Incidente,Leiaute desatualizado,Resolvido,6.3
+OC048,2026-08-05,C043,NF-e monofásica,Requisição,Parametrização de regime incorreta,Resolvido,3.2
+OC049,2026-08-16,C050,NF-e,Incidente,Parametrização de regime incorreta,Resolvido,8.6
+OC050,2026-09-01,C018,NFC-e,Incidente,Outros,Resolvido,2.2
+OC051,2026-10-02,C051,NF-e,Incidente,Leiaute desatualizado,Resolvido,2.3
+OC052,2026-09-08,C010,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,3.9
+OC053,2026-11-06,C001,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,4.4
+OC054,2026-10-06,C044,NF-e monofásica,Incidente,Cadastro de produto incompleto,Resolvido,3.5
+OC055,2026-12-07,C049,NFC-e,Requisição,Parametrização de regime incorreta,Resolvido,3.1
+OC056,2026-09-01,C048,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,5.8
+OC057,2026-08-14,C038,NFS-e,Incidente,Cadastro de produto incompleto,Resolvido,0.7
+OC058,2026-11-29,C052,NFC-e,Incidente,Cadastro de produto incompleto,Resolvido,5.2
+OC059,2026-08-28,C023,NFC-e,Incidente,Regra fiscal indefinida,Resolvido,2.7
+OC060,2026-11-26,C011,MDF-e,Incidente,Cadastro de produto incompleto,Resolvido,4.2
+OC061,2026-11-15,C004,NF-e,Incidente,Outros,Resolvido,4.3
+OC062,2026-09-06,C044,NFC-e,Incidente,Regra fiscal indefinida,Resolvido,7.5
+OC063,2026-11-17,C014,NF-e,Incidente,Dado de destinatário inconsistente,Resolvido,0.8
+OC064,2026-09-02,C040,NFS-e,Requisição,Regra fiscal indefinida,Resolvido,5.4
+OC065,2026-11-16,C040,NFS-e,Incidente,Outros,Resolvido,3.5
+OC066,2026-09-18,C031,NF-e,Incidente,Parametrização de regime incorreta,Resolvido,21.5
+OC067,2026-11-29,C040,NFS-e,Incidente,Cadastro de produto incompleto,Resolvido,18.0
+OC068,2026-08-17,C015,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,8.9
+OC069,2026-10-04,C047,NFC-e,Incidente,Dado de destinatário inconsistente,Resolvido,11.3
+OC070,2026-10-12,C043,NF-e monofásica,Incidente,Cadastro de produto incompleto,Resolvido,4.3
+OC071,2026-10-28,C014,MDF-e,Incidente,Cadastro de produto incompleto,Resolvido,7.8
+OC072,2026-10-28,C034,MDF-e,Incidente,Regra fiscal indefinida,Resolvido,8.8
+OC073,2026-08-24,C014,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,4.0
+OC074,2026-08-09,C012,MDF-e,Incidente,Cadastro de produto incompleto,Resolvido,19.2
+OC075,2026-11-10,C017,NFC-e,Incidente,Cadastro de produto incompleto,Resolvido,0.9
+OC076,2026-10-09,C040,NFS-e,Incidente,Cadastro de produto incompleto,Resolvido,2.1
+OC077,2026-11-14,C007,NFC-e,Incidente,Dado de destinatário inconsistente,Resolvido,2.9
+OC078,2026-11-05,C002,NF-e,Requisição,Cadastro de produto incompleto,Resolvido,2.5
+OC079,2026-09-12,C045,NF-e monofásica,Incidente,Dado de destinatário inconsistente,Resolvido,1.4
+OC080,2026-09-13,C020,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,2.2
+OC081,2026-11-09,C011,NF-e,Incidente,Cadastro de produto incompleto,Resolvido,1.4
+OC082,2026-08-29,C046,NFC-e,Incidente,Leiaute desatualizado,Resolvido,7.5
+OC083,2026-11-12,C031,NFC-e,Incidente,Outros,Resolvido,1.9
+OC084,2026-11-21,C009,NF-e,Incidente,Parametrização de regime incorreta,Resolvido,6.4
+OC085,2026-11-08,C017,NFC-e,Incidente,Leiaute desatualizado,Resolvido,6.5
+OC086,2026-09-13,C001,NFC-e,Incidente,Leiaute desatualizado,Resolvido,4.4
+OC087,2026-10-10,C016,NF-e,Incidente,Leiaute desatualizado,Resolvido,4.1
+OC088,2026-11-25,C028,NFC-e,Requisição,Regra fiscal indefinida,Resolvido,2.7
+OC089,2026-09-19,C029,NFC-e,Incidente,Leiaute desatualizado,Resolvido,2.4
+OC090,2026-11-24,C045,NF-e monofásica,Incidente,Regra fiscal indefinida,Resolvido,14.1
+OC091,2026-08-09,C019,NFC-e,Incidente,Outros,Resolvido,4.1
+OC092,2026-09-02,C013,MDF-e,Incidente,Cadastro de produto incompleto,Resolvido,3.7
+OC093,2026-11-30,C008,NF-e,Incidente,Regra fiscal indefinida,Resolvido,3.7
+OC094,2026-08-15,C015,NF-e,Requisição,Cadastro de produto incompleto,Resolvido,5.0
+OC095,2026-08-15,C021,NFC-e,Incidente,Parametrização de regime incorreta,Resolvido,4.7
+OC096,2026-08-24,C017,NF-e,Incidente,Leiaute desatualizado,Resolvido,2.7

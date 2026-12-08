@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Defs_asis" targetNamespace="http://example.org/Requisicao-legal-cbs-ibs">
+  <bpmn:collaboration id="Colab_asis">
+    <bpmn:participant id="Part_asis" name="AS-IS · Adequação legal tratada como demanda avulsa (situação-problema)" processRef="Proc_asis"/>
+  </bpmn:collaboration>
+  <bpmn:process id="Proc_asis" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_asis">
+      <bpmn:lane id="Lane_asis_0" name="Área Fiscal">
+        <bpmn:flowNodeRef>A_S</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>A_T1</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_asis_1" name="Sustentação de TI">
+        <bpmn:flowNodeRef>A_T2</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_asis_2" name="Desenvolvimento">
+        <bpmn:flowNodeRef>A_T3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>A_T4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>A_T5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_asis_3" name="Cliente">
+        <bpmn:flowNodeRef>A_T6</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>A_G1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>A_E</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="A_S" name="Mudança na legislação percebida"><bpmn:outgoing>F_A_S_A_T1</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="A_T1" name="Avisar a TI por e-mail ou mensagem"><bpmn:incoming>F_A_S_A_T1</bpmn:incoming><bpmn:outgoing>F_A_T1_A_T2</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="A_T2" name="Abrir chamado (incidente ou melhoria)"><bpmn:incoming>F_A_T1_A_T2</bpmn:incoming><bpmn:incoming>F_A_G1_A_T2</bpmn:incoming><bpmn:outgoing>F_A_T2_A_T3</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="A_T3" name="Analisar sob demanda, sem análise de impacto"><bpmn:incoming>F_A_T2_A_T3</bpmn:incoming><bpmn:outgoing>F_A_T3_A_T4</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="A_T4" name="Desenvolver e testar informalmente"><bpmn:incoming>F_A_T3_A_T4</bpmn:incoming><bpmn:outgoing>F_A_T4_A_T5</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="A_T5" name="Publicar a versão para todos os clientes"><bpmn:incoming>F_A_T4_A_T5</bpmn:incoming><bpmn:outgoing>F_A_T5_A_T6</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="A_T6" name="Emitir documentos fiscais"><bpmn:incoming>F_A_T5_A_T6</bpmn:incoming><bpmn:outgoing>F_A_T6_A_G1</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="A_G1" name="Rejeitou ou calculou errado?"><bpmn:incoming>F_A_T6_A_G1</bpmn:incoming><bpmn:outgoing>F_A_G1_A_T2</bpmn:outgoing><bpmn:outgoing>F_A_G1_A_E</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="A_E" name="Encerrado sem evidência"><bpmn:incoming>F_A_G1_A_E</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="F_A_S_A_T1" sourceRef="A_S" targetRef="A_T1"/>
+    <bpmn:sequenceFlow id="F_A_T1_A_T2" sourceRef="A_T1" targetRef="A_T2"/>
+    <bpmn:sequenceFlow id="F_A_T2_A_T3" sourceRef="A_T2" targetRef="A_T3"/>
+    <bpmn:sequenceFlow id="F_A_T3_A_T4" sourceRef="A_T3" targetRef="A_T4"/>
+    <bpmn:sequenceFlow id="F_A_T4_A_T5" sourceRef="A_T4" targetRef="A_T5"/>
+    <bpmn:sequenceFlow id="F_A_T5_A_T6" sourceRef="A_T5" targetRef="A_T6"/>
+    <bpmn:sequenceFlow id="F_A_T6_A_G1" sourceRef="A_T6" targetRef="A_G1"/>
+    <bpmn:sequenceFlow id="F_A_G1_A_T2" name="Sim: novo chamado" sourceRef="A_G1" targetRef="A_T2"/>
+    <bpmn:sequenceFlow id="F_A_G1_A_E" name="Não" sourceRef="A_G1" targetRef="A_E"/>
+    <bpmn:textAnnotation id="A_N1"><bpmn:text>Sem classificar requisição x mudança e sem prazo legal</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="As_A_N1" sourceRef="A_T2" targetRef="A_N1"/>
+    <bpmn:textAnnotation id="A_N2"><bpmn:text>Sem impacto por módulo, regime ou cliente</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="As_A_N2" sourceRef="A_T3" targetRef="A_N2"/>
+    <bpmn:textAnnotation id="A_N3"><bpmn:text>Sem plano de rollback nem critério de aceite</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="As_A_N3" sourceRef="A_T4" targetRef="A_N3"/>
+    <bpmn:textAnnotation id="A_N4"><bpmn:text>Sem GMUD; todos os clientes ao mesmo tempo</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="As_A_N4" sourceRef="A_T5" targetRef="A_N4"/>
+    <bpmn:textAnnotation id="A_N5"><bpmn:text>Erro só aparece na emissão do cliente</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="As_A_N5" sourceRef="A_T6" targetRef="A_N5"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diag_asis">
+    <bpmndi:BPMNPlane id="Plane_asis" bpmnElement="Colab_asis">
+      <bpmndi:BPMNShape id="S_Part_asis" bpmnElement="Part_asis" isHorizontal="true"><dc:Bounds x="20" y="40" width="1212" height="660"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Lane_asis_0" bpmnElement="Lane_asis_0" isHorizontal="true"><dc:Bounds x="50" y="40" width="1182" height="165"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Lane_asis_1" bpmnElement="Lane_asis_1" isHorizontal="true"><dc:Bounds x="50" y="205" width="1182" height="165"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Lane_asis_2" bpmnElement="Lane_asis_2" isHorizontal="true"><dc:Bounds x="50" y="370" width="1182" height="165"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Lane_asis_3" bpmnElement="Lane_asis_3" isHorizontal="true"><dc:Bounds x="50" y="535" width="1182" height="165"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_S" bpmnElement="A_S"><dc:Bounds x="130" y="84" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_T1" bpmnElement="A_T1"><dc:Bounds x="216" y="68" width="112" height="68"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_T2" bpmnElement="A_T2"><dc:Bounds x="340" y="233" width="112" height="68"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_T3" bpmnElement="A_T3"><dc:Bounds x="464" y="398" width="112" height="68"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_T4" bpmnElement="A_T4"><dc:Bounds x="588" y="398" width="112" height="68"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_T5" bpmnElement="A_T5"><dc:Bounds x="712" y="398" width="112" height="68"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_T6" bpmnElement="A_T6"><dc:Bounds x="836" y="563" width="112" height="68"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_G1" bpmnElement="A_G1" isMarkerVisible="true"><dc:Bounds x="994" y="575" width="44" height="44"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_E" bpmnElement="A_E"><dc:Bounds x="1122" y="579" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_N1" bpmnElement="A_N1"><dc:Bounds x="336" y="315" width="120" height="46"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_N2" bpmnElement="A_N2"><dc:Bounds x="460" y="480" width="120" height="46"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_N3" bpmnElement="A_N3"><dc:Bounds x="584" y="480" width="120" height="46"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_N4" bpmnElement="A_N4"><dc:Bounds x="708" y="480" width="120" height="46"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_A_N5" bpmnElement="A_N5"><dc:Bounds x="832" y="645" width="120" height="46"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="E_F_A_S_A_T1" bpmnElement="F_A_S_A_T1"><di:waypoint x="166" y="102"/><di:waypoint x="216" y="102"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_T1_A_T2" bpmnElement="F_A_T1_A_T2"><di:waypoint x="328" y="102"/><di:waypoint x="334" y="102"/><di:waypoint x="334" y="267"/><di:waypoint x="340" y="267"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_T2_A_T3" bpmnElement="F_A_T2_A_T3"><di:waypoint x="452" y="267"/><di:waypoint x="458" y="267"/><di:waypoint x="458" y="432"/><di:waypoint x="464" y="432"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_T3_A_T4" bpmnElement="F_A_T3_A_T4"><di:waypoint x="576" y="432"/><di:waypoint x="588" y="432"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_T4_A_T5" bpmnElement="F_A_T4_A_T5"><di:waypoint x="700" y="432"/><di:waypoint x="712" y="432"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_T5_A_T6" bpmnElement="F_A_T5_A_T6"><di:waypoint x="824" y="432"/><di:waypoint x="830" y="432"/><di:waypoint x="830" y="597"/><di:waypoint x="836" y="597"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_T6_A_G1" bpmnElement="F_A_T6_A_G1"><di:waypoint x="948" y="597"/><di:waypoint x="994" y="597"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_G1_A_T2" bpmnElement="F_A_G1_A_T2"><di:waypoint x="1016" y="575"/><di:waypoint x="1016" y="219"/><di:waypoint x="396" y="219"/><di:waypoint x="396" y="233"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_F_A_G1_A_E" bpmnElement="F_A_G1_A_E"><di:waypoint x="1038" y="597"/><di:waypoint x="1122" y="597"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_As_A_N1" bpmnElement="As_A_N1"><di:waypoint x="396" y="301"/><di:waypoint x="396" y="315"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_As_A_N2" bpmnElement="As_A_N2"><di:waypoint x="520" y="466"/><di:waypoint x="520" y="480"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_As_A_N3" bpmnElement="As_A_N3"><di:waypoint x="644" y="466"/><di:waypoint x="644" y="480"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_As_A_N4" bpmnElement="As_A_N4"><di:waypoint x="768" y="466"/><di:waypoint x="768" y="480"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_As_A_N5" bpmnElement="As_A_N5"><di:waypoint x="892" y="631"/><di:waypoint x="892" y="645"/></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

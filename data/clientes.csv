@@ -1,0 +1,53 @@
+cliente_id,nome,segmento,regime,uf,versao_erp,ambiente_homolog,documentos
+C001,Supermercado 01,Supermercado,Lucro Real,BA,8.3,Não,NF-e;NFC-e
+C002,Supermercado 02,Supermercado,Simples Nacional,GO,8.5,Sim,NF-e;NFC-e
+C003,Supermercado 03,Supermercado,Lucro Presumido,SC,8.5,Sim,NF-e;NFC-e
+C004,Supermercado 04,Supermercado,Lucro Presumido,SP,8.4,Não,NF-e;NFC-e
+C005,Supermercado 05,Supermercado,Lucro Presumido,SC,8.4,Sim,NF-e;NFC-e
+C006,Supermercado 06,Supermercado,Lucro Real,RS,8.5,Não,NF-e;NFC-e
+C007,Supermercado 07,Supermercado,Lucro Presumido,SP,8.4,Sim,NF-e;NFC-e
+C008,Supermercado 08,Supermercado,Lucro Presumido,PR,8.5,Sim,NF-e;NFC-e
+C009,Supermercado 09,Supermercado,Lucro Presumido,GO,8.4,Sim,NF-e;NFC-e
+C010,Atacado 01,Atacado,Lucro Presumido,RS,8.5,Sim,NF-e;MDF-e
+C011,Atacado 02,Atacado,Lucro Real,GO,8.5,Não,NF-e;MDF-e
+C012,Atacado 03,Atacado,Lucro Real,GO,8.5,Sim,NF-e;MDF-e
+C013,Atacado 04,Atacado,Lucro Presumido,RJ,8.5,Sim,NF-e;MDF-e
+C014,Atacado 05,Atacado,Lucro Presumido,GO,8.4,Sim,NF-e;MDF-e
+C015,Atacado 06,Atacado,Lucro Presumido,BA,8.3,Sim,NF-e;MDF-e
+C016,Farmácia 01,Farmácia,Lucro Presumido,SP,8.5,Não,NF-e;NFC-e
+C017,Farmácia 02,Farmácia,Simples Nacional,SP,8.5,Sim,NF-e;NFC-e
+C018,Farmácia 03,Farmácia,Simples Nacional,BA,8.4,Sim,NF-e;NFC-e
+C019,Farmácia 04,Farmácia,Simples Nacional,PR,8.5,Não,NF-e;NFC-e
+C020,Farmácia 05,Farmácia,Lucro Presumido,MG,8.4,Não,NF-e;NFC-e
+C021,Farmácia 06,Farmácia,Lucro Real,SP,8.5,Não,NF-e;NFC-e
+C022,Material de Construção 01,Material de Construção,Simples Nacional,RS,8.4,Sim,NF-e;NFC-e
+C023,Material de Construção 02,Material de Construção,Lucro Presumido,BA,8.5,Não,NF-e;NFC-e
+C024,Material de Construção 03,Material de Construção,Lucro Presumido,SP,8.4,Sim,NF-e;NFC-e
+C025,Material de Construção 04,Material de Construção,Simples Nacional,SP,8.5,Sim,NF-e;NFC-e
+C026,Material de Construção 05,Material de Construção,Simples Nacional,BA,8.4,Sim,NF-e;NFC-e
+C027,Material de Construção 06,Material de Construção,Simples Nacional,RJ,8.5,Não,NF-e;NFC-e
+C028,Autopeças 01,Autopeças,Lucro Presumido,SC,8.4,Sim,NF-e;NFC-e;NF-e importação
+C029,Autopeças 02,Autopeças,Simples Nacional,RJ,8.4,Sim,NF-e;NFC-e;NF-e importação
+C030,Autopeças 03,Autopeças,Lucro Real,SP,8.5,Sim,NF-e;NFC-e;NF-e importação
+C031,Autopeças 04,Autopeças,Simples Nacional,SP,8.4,Sim,NF-e;NFC-e;NF-e importação
+C032,Autopeças 05,Autopeças,Lucro Presumido,BA,8.4,Sim,NF-e;NFC-e;NF-e importação
+C033,Transportadora 01,Transportadora,Lucro Presumido,SP,8.3,Sim,CT-e;MDF-e
+C034,Transportadora 02,Transportadora,Lucro Presumido,SC,8.4,Sim,CT-e;MDF-e
+C035,Transportadora 03,Transportadora,Lucro Presumido,SP,8.4,Sim,CT-e;MDF-e
+C036,Transportadora 04,Transportadora,Lucro Presumido,SP,8.4,Sim,CT-e;MDF-e
+C037,Prestador de Serviços 01,Prestador de Serviços,Lucro Presumido,SP,8.4,Sim,NFS-e locação/cessão
+C038,Prestador de Serviços 02,Prestador de Serviços,Simples Nacional,RJ,8.3,Sim,NFS-e
+C039,Prestador de Serviços 03,Prestador de Serviços,Lucro Presumido,RS,8.3,Sim,NFS-e
+C040,Prestador de Serviços 04,Prestador de Serviços,Lucro Presumido,PR,8.5,Sim,NFS-e
+C041,Prestador de Serviços 05,Prestador de Serviços,Lucro Real,SC,8.4,Sim,NFS-e
+C042,Prestador de Serviços 06,Prestador de Serviços,Lucro Presumido,RJ,8.4,Sim,NFS-e
+C043,Posto de Combustível 01,Posto de Combustível,Lucro Presumido,SP,8.5,Sim,NFC-e;NF-e monofásica
+C044,Posto de Combustível 02,Posto de Combustível,Simples Nacional,SP,8.3,Sim,NFC-e;NF-e monofásica
+C045,Posto de Combustível 03,Posto de Combustível,Simples Nacional,SP,8.5,Não,NFC-e;NF-e monofásica
+C046,Posto de Combustível 04,Posto de Combustível,Simples Nacional,SC,8.3,Sim,NFC-e;NF-e monofásica
+C047,Vestuário 01,Vestuário,Lucro Presumido,BA,8.4,Sim,NF-e;NFC-e
+C048,Vestuário 02,Vestuário,Simples Nacional,RJ,8.4,Sim,NF-e;NFC-e
+C049,Vestuário 03,Vestuário,Lucro Presumido,SP,8.5,Sim,NF-e;NFC-e
+C050,Vestuário 04,Vestuário,Lucro Presumido,PR,8.5,Sim,NF-e;NFC-e
+C051,Vestuário 05,Vestuário,Simples Nacional,RJ,8.4,Sim,NF-e;NFC-e
+C052,Vestuário 06,Vestuário,Lucro Presumido,SC,8.5,Sim,NF-e;NFC-e

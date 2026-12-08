@@ -1,0 +1,5 @@
+defeito_id,descricao,teste_id,severidade,tratamento
+DEF-01,Carga em lote ignorava itens sem cClassTrib em vez de listá-los,TC-008,Média,Corrigido na Onda 1
+DEF-02,"Devolução recalculava IBS/CBS com alíquota vigente, não a da nota de origem",TC-027,Alta,Corrigido na Onda 1
+DEF-03,Grupo IBSCBS gerado fora da ordem do schema em NF-e com desconto,TC-005,Alta,Corrigido por GMUD emergencial (GMUD-2026-034)
+DEF-04,Arredondamento por item divergia do total na NFS-e,TC-013,Alta,Corrigido na Onda 2 (rollback da GMUD-2026-055 e reaplicação na GMUD-2026-057)

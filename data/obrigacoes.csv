@@ -1,0 +1,104 @@
+obrigacao_id,cliente_id,documento,regime,prazo_legal,onda,status,data_golive,causa_atraso,dias_para_prazo,risco,atrasada
+OB001,C001,NF-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-07-25,,-126,Concluído,Não
+OB002,C001,NFC-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-07-26,,-126,Concluído,Não
+OB003,C002,NF-e,Simples Nacional,2027-01-01,Onda 4,Não iniciado,,,25,Crítico,Não
+OB004,C002,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB005,C003,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-19,,-126,Concluído,Não
+OB006,C003,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-31,Cadastro de produto sem cClassTrib,-126,Concluído,Sim
+OB007,C004,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-27,,-126,Concluído,Não
+OB008,C004,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-14,,-126,Concluído,Não
+OB009,C005,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-18,,-126,Concluído,Não
+OB010,C005,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-19,,-126,Concluído,Não
+OB011,C006,NF-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-08-12,Cadastro de produto sem cClassTrib,-126,Concluído,Sim
+OB012,C006,NFC-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-08-05,Homologação do cliente lenta,-126,Concluído,Sim
+OB013,C007,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-24,Cadastro de produto sem cClassTrib,-126,Concluído,Sim
+OB014,C007,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-27,,-126,Concluído,Não
+OB015,C008,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-15,,-126,Concluído,Não
+OB016,C008,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-31,Homologação do cliente lenta,-126,Concluído,Sim
+OB017,C009,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-31,,-126,Concluído,Não
+OB018,C009,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-12,,-126,Concluído,Não
+OB019,C010,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-25,,-126,Concluído,Não
+OB020,C010,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Em homologação,,Homologação do cliente lenta,-126,Crítico,Sim
+OB021,C011,NF-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-06-21,,-126,Concluído,Não
+OB022,C011,MDF-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-07-06,,-126,Concluído,Não
+OB023,C012,NF-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-08-18,Regra tributária sem definição da área Fiscal,-126,Concluído,Sim
+OB024,C012,MDF-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-08-15,Homologação do cliente lenta,-126,Concluído,Sim
+OB025,C013,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-07,,-126,Concluído,Não
+OB026,C013,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-28,,-126,Concluído,Não
+OB027,C014,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-30,,-126,Concluído,Não
+OB028,C014,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-24,,-126,Concluído,Não
+OB029,C015,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-24,,-126,Concluído,Não
+OB030,C015,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Em homologação,,Regra tributária sem definição da área Fiscal,-126,Crítico,Sim
+OB031,C016,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-24,,-126,Concluído,Não
+OB032,C016,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-05,Cadastro de produto sem cClassTrib,-126,Concluído,Sim
+OB033,C017,NF-e,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB034,C017,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB035,C018,NF-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB036,C018,NFC-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-11-26,,25,Concluído,Não
+OB037,C019,NF-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-11-15,,25,Concluído,Não
+OB038,C019,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB039,C020,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-17,,-126,Concluído,Não
+OB040,C020,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-04,Leiaute atualizado durante o desenvolvimento,-126,Concluído,Sim
+OB041,C021,NF-e,Lucro Real,2026-08-03,Onda 1,Em homologação,,Leiaute atualizado durante o desenvolvimento,-126,Crítico,Sim
+OB042,C021,NFC-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-07-22,,-126,Concluído,Não
+OB043,C022,NF-e,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB044,C022,NFC-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-11-23,,25,Concluído,Não
+OB045,C023,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-11,,-126,Concluído,Não
+OB046,C023,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-26,,-126,Concluído,Não
+OB047,C024,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-20,,-126,Concluído,Não
+OB048,C024,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-15,,-126,Concluído,Não
+OB049,C025,NF-e,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB050,C025,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB051,C026,NF-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB052,C026,NFC-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-10-20,,25,Concluído,Não
+OB053,C027,NF-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB054,C027,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB055,C028,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-29,,-126,Concluído,Não
+OB056,C028,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-06,,-126,Concluído,Não
+OB057,C028,NF-e importação,Lucro Presumido,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB058,C029,NF-e,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB059,C029,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB060,C029,NF-e importação,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB061,C030,NF-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-07-08,,-126,Concluído,Não
+OB062,C030,NFC-e,Lucro Real,2026-08-03,Onda 1,Concluído,2026-06-26,,-126,Concluído,Não
+OB063,C030,NF-e importação,Lucro Real,2027-01-01,Onda 4,Não iniciado,,,25,Crítico,Não
+OB064,C031,NF-e,Simples Nacional,2027-01-01,Onda 4,Não iniciado,,,25,Crítico,Não
+OB065,C031,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB066,C031,NF-e importação,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB067,C032,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-30,,-126,Concluído,Não
+OB068,C032,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-28,,-126,Concluído,Não
+OB069,C032,NF-e importação,Lucro Presumido,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB070,C033,CT-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-26,,-126,Concluído,Não
+OB071,C033,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-15,,-126,Concluído,Não
+OB072,C034,CT-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-30,,-126,Concluído,Não
+OB073,C034,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-24,,-126,Concluído,Não
+OB074,C035,CT-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-16,Regra tributária sem definição da área Fiscal,-126,Concluído,Sim
+OB075,C035,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Em homologação,,Regra tributária sem definição da área Fiscal,-126,Crítico,Sim
+OB076,C036,CT-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-20,Cadastro de produto sem cClassTrib,-126,Concluído,Sim
+OB077,C036,MDF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-26,,-126,Concluído,Não
+OB078,C037,NFS-e locação/cessão,Lucro Presumido,2026-12-01,Onda 3,Concluído,2026-12-05,Leiaute atualizado durante o desenvolvimento,-6,Concluído,Sim
+OB079,C038,NFS-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-11-07,,25,Concluído,Não
+OB080,C039,NFS-e,Lucro Presumido,2026-10-01,Onda 2,Concluído,2026-09-20,,-67,Concluído,Não
+OB081,C040,NFS-e,Lucro Presumido,2026-10-01,Onda 2,Em homologação,,Cadastro de produto sem cClassTrib,-67,Crítico,Sim
+OB082,C041,NFS-e,Lucro Real,2026-10-01,Onda 2,Concluído,2026-10-21,Leiaute atualizado durante o desenvolvimento,-67,Concluído,Sim
+OB083,C042,NFS-e,Lucro Presumido,2026-10-01,Onda 2,Em homologação,,Cadastro de produto sem cClassTrib,-67,Crítico,Sim
+OB084,C043,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-27,,-126,Concluído,Não
+OB085,C043,NF-e monofásica,Lucro Presumido,2027-01-01,Onda 4,Concluído,2026-11-22,,25,Concluído,Não
+OB086,C044,NFC-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-11-09,,25,Concluído,Não
+OB087,C044,NF-e monofásica,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB088,C045,NFC-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-10-27,,25,Concluído,Não
+OB089,C045,NF-e monofásica,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB090,C046,NFC-e,Simples Nacional,2027-01-01,Onda 4,Não iniciado,,,25,Crítico,Não
+OB091,C046,NF-e monofásica,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB092,C047,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-08,,-126,Concluído,Não
+OB093,C047,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-23,,-126,Concluído,Não
+OB094,C048,NF-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB095,C048,NFC-e,Simples Nacional,2027-01-01,Onda 4,Concluído,2026-11-09,,25,Concluído,Não
+OB096,C049,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-27,,-126,Concluído,Não
+OB097,C049,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-20,,-126,Concluído,Não
+OB098,C050,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-06-30,,-126,Concluído,Não
+OB099,C050,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-09,,-126,Concluído,Não
+OB100,C051,NF-e,Simples Nacional,2027-01-01,Onda 4,Em desenvolvimento,,,25,Alto,Não
+OB101,C051,NFC-e,Simples Nacional,2027-01-01,Onda 4,Em homologação,,,25,Médio,Não
+OB102,C052,NF-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-08-28,Ambiente de homologação indisponível,-126,Concluído,Sim
+OB103,C052,NFC-e,Lucro Presumido,2026-08-03,Onda 1,Concluído,2026-07-15,,-126,Concluído,Não

@@ -1,0 +1,8 @@
+gmud_id,onda,descricao,tipo,data_planejada,data_execucao,resultado,versao_erp
+GMUD-2026-031,Onda 1,Campos IBS/CBS em NF-e/NFC-e/CT-e/MDF-e e pré-validação interna,Normal,2026-07-25,2026-07-25,Sucesso,8.5
+GMUD-2026-034,Onda 1,Correção da ordem dos grupos no XML (defeito DEF-03),Emergencial,2026-07-31,2026-07-31,Sucesso,8.5.1
+GMUD-2026-052,Onda 2,Campos IBS/CBS na NFS-e (serviços gerais),Normal,2026-09-26,2026-09-26,Sucesso com ressalvas,8.6
+GMUD-2026-055,Onda 2,Ajuste de arredondamento IBS/CBS na NFS-e,Normal,2026-10-10,2026-10-10,Rollback,8.6.1
+GMUD-2026-057,Onda 2,Reaplicação do ajuste de arredondamento (após correção),Normal,2026-10-17,2026-10-17,Sucesso,8.6.2
+GMUD-2026-071,Onda 3,NFS-e de locação/cessão (serviço específico),Normal,2026-11-28,2026-11-28,Sucesso,8.7
+GMUD-2026-078,Onda 4,"Simples Nacional, NF-e de importação e monofásica (combustíveis)",Normal,2026-12-19,,Planejada,8.8

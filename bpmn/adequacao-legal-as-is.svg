@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1232 744" width="1232" height="744" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52606d"/></marker></defs>
+<rect width="1232" height="744" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="600" fill="#1f2933">AS-IS · Adequação legal tratada como demanda avulsa (situação-problema)</text>
+<rect x="20" y="40" width="1192" height="165" fill="#f5f7fa" stroke="#cbd2d9"/>
+<rect x="20" y="40" width="30" height="165" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,122.5) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Área Fiscal</text>
+<rect x="20" y="205" width="1192" height="165" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="20" y="205" width="30" height="165" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,287.5) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Sustentação de TI</text>
+<rect x="20" y="370" width="1192" height="165" fill="#f5f7fa" stroke="#cbd2d9"/>
+<rect x="20" y="370" width="30" height="165" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,452.5) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Desenvolvimento</text>
+<rect x="20" y="535" width="1192" height="165" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="20" y="535" width="30" height="165" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,617.5) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Cliente</text>
+<path d="M166,102 L216,102" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M328,102 L334,102 L334,267 L340,267" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M452,267 L458,267 L458,432 L464,432" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M576,432 L588,432" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M700,432 L712,432" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M824,432 L830,432 L830,597 L836,597" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M948,597 L994,597" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M1016,575 L1016,219 L396,219 L396,233" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="1022" y="569" font-size="10" font-weight="600" fill="#1f2933">Sim: novo chamado</text>
+<path d="M1038,597 L1122,597" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="1048" y="591" font-size="10" font-weight="600" fill="#1f2933">Não</text>
+<circle cx="148" cy="102" r="16" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="148" y="135.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="400"><tspan x="148" dy="0">Mudança na</tspan><tspan x="148" dy="12">legislação percebida</tspan></text>
+<rect x="216" y="68" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="272" y="99.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="272" dy="0">Avisar a TI por</tspan><tspan x="272" dy="13">e-mail ou mensagem</tspan></text>
+<rect x="340" y="233" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="396" y="258.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="396" dy="0">Abrir chamado</tspan><tspan x="396" dy="13">(incidente ou</tspan><tspan x="396" dy="13">melhoria)</tspan></text>
+<rect x="464" y="398" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="520" y="423.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="520" dy="0">Analisar sob</tspan><tspan x="520" dy="13">demanda, sem</tspan><tspan x="520" dy="13">análise de impacto</tspan></text>
+<rect x="588" y="398" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="644" y="423.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="644" dy="0">Desenvolver e</tspan><tspan x="644" dy="13">testar</tspan><tspan x="644" dy="13">informalmente</tspan></text>
+<rect x="712" y="398" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="768" y="423.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="768" dy="0">Publicar a versão</tspan><tspan x="768" dy="13">para todos os</tspan><tspan x="768" dy="13">clientes</tspan></text>
+<rect x="836" y="563" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="892" y="594.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="892" dy="0">Emitir documentos</tspan><tspan x="892" dy="13">fiscais</tspan></text>
+<polygon points="1016,575 1038,597 1016,619 994,597" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<path d="M1008,589 L1024,605 M1024,589 L1008,605" stroke="#3e4c59" stroke-width="2.5"/>
+<text x="1016" y="630.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="600"><tspan x="1016" dy="0">Rejeitou ou calculou</tspan><tspan x="1016" dy="12">errado?</tspan></text>
+<circle cx="1140" cy="597" r="16" fill="#ffffff" stroke="#3e4c59" stroke-width="4"/>
+<text x="1140" y="630.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="400"><tspan x="1140" dy="0">Encerrado sem</tspan><tspan x="1140" dy="12">evidência</tspan></text>
+<line x1="396" y1="301" x2="396" y2="315" stroke="#9aa5b1" stroke-dasharray="3 3"/>
+<path d="M346,315 L336,315 L336,361 L346,361" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="336" y="315" width="120" height="46" fill="#fffbea" fill-opacity="0.9" stroke="none"/>
+<path d="M346,315 L336,315 L336,361 L346,361" fill="none" stroke="#b44d12" stroke-width="1.5"/>
+<text x="396" y="329.6" text-anchor="middle" font-size="10" fill="#7c2d12" font-weight="400"><tspan x="396" dy="0">Sem classificar</tspan><tspan x="396" dy="12">requisição x mudança e</tspan><tspan x="396" dy="12">sem prazo legal</tspan></text>
+<line x1="520" y1="466" x2="520" y2="480" stroke="#9aa5b1" stroke-dasharray="3 3"/>
+<path d="M470,480 L460,480 L460,526 L470,526" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="460" y="480" width="120" height="46" fill="#fffbea" fill-opacity="0.9" stroke="none"/>
+<path d="M470,480 L460,480 L460,526 L470,526" fill="none" stroke="#b44d12" stroke-width="1.5"/>
+<text x="520" y="500.6" text-anchor="middle" font-size="10" fill="#7c2d12" font-weight="400"><tspan x="520" dy="0">Sem impacto por módulo,</tspan><tspan x="520" dy="12">regime ou cliente</tspan></text>
+<line x1="644" y1="466" x2="644" y2="480" stroke="#9aa5b1" stroke-dasharray="3 3"/>
+<path d="M594,480 L584,480 L584,526 L594,526" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="584" y="480" width="120" height="46" fill="#fffbea" fill-opacity="0.9" stroke="none"/>
+<path d="M594,480 L584,480 L584,526 L594,526" fill="none" stroke="#b44d12" stroke-width="1.5"/>
+<text x="644" y="500.6" text-anchor="middle" font-size="10" fill="#7c2d12" font-weight="400"><tspan x="644" dy="0">Sem plano de rollback</tspan><tspan x="644" dy="12">nem critério de aceite</tspan></text>
+<line x1="768" y1="466" x2="768" y2="480" stroke="#9aa5b1" stroke-dasharray="3 3"/>
+<path d="M718,480 L708,480 L708,526 L718,526" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="708" y="480" width="120" height="46" fill="#fffbea" fill-opacity="0.9" stroke="none"/>
+<path d="M718,480 L708,480 L708,526 L718,526" fill="none" stroke="#b44d12" stroke-width="1.5"/>
+<text x="768" y="500.6" text-anchor="middle" font-size="10" fill="#7c2d12" font-weight="400"><tspan x="768" dy="0">Sem GMUD; todos os</tspan><tspan x="768" dy="12">clientes ao mesmo tempo</tspan></text>
+<line x1="892" y1="631" x2="892" y2="645" stroke="#9aa5b1" stroke-dasharray="3 3"/>
+<path d="M842,645 L832,645 L832,691 L842,691" fill="none" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="832" y="645" width="120" height="46" fill="#fffbea" fill-opacity="0.9" stroke="none"/>
+<path d="M842,645 L832,645 L832,691 L842,691" fill="none" stroke="#b44d12" stroke-width="1.5"/>
+<text x="892" y="665.6" text-anchor="middle" font-size="10" fill="#7c2d12" font-weight="400"><tspan x="892" dy="0">Erro só aparece na</tspan><tspan x="892" dy="12">emissão do cliente</tspan></text>
+</svg>
