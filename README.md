@@ -33,7 +33,7 @@ A carteira tem **103 obrigações** (documento fiscal × cliente) em 52 clientes
 
 ![Painel de acompanhamento](docs/img/painel.png)
 
-Abra `dashboard/index.html` no navegador (não precisa de servidor). Para publicar, ative o GitHub Pages neste repositório e use o endereço `/dashboard/`.
+**[Abrir o painel interativo](https://ffutagawa.github.io/Requisicao-legal-cbs-ibs/dashboard/)**. Também funciona offline: abra `dashboard/index.html` no navegador, sem servidor.
 
 ## Fluxo TO-BE
 
